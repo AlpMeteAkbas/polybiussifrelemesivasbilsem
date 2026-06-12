@@ -1,0 +1,62 @@
+﻿body{
+    margin:0;
+    font-family:Segoe UI, sans-serif;
+    background: radial-gradient(circle at top,#0a0f1f,#050814);
+    color:#d6ffe9;
+    text-align:center;
+}
+
+h1{
+    margin-top:25px;
+    font-weight:600;
+}
+
+.menu{
+    margin:20px;
+}
+
+button{
+    padding:12px 20px;
+    margin:5px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(135deg,#00ffb3,#00c3ff);
+    color:#001018;
+    font-weight:600;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.card{
+    width:80%;
+    max-width:500px;
+    margin:20px auto;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.04);
+    backdrop-filter: blur(12px);
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+input,textarea{
+    width:90%;
+    margin:10px;
+    padding:12px;
+    border-radius:12px;
+    border:none;
+    background:rgba(255,255,255,0.06);
+    color:#fff;
+    outline:none;
+}
+
+.hidden{
+    display:none;
+}
+
+div{
+    word-break:break-word;
+    margin-top:10px;
+}
